@@ -1,3 +1,3 @@
-![](https://preview.redd.it/4h5wusupwm5i1.gif?width=320&crop=smart&format=png8&s=c4e1d982a6edf4e3f499d9e75e27d92d7c86811f)
+![](https://preview.redd.it/rc1eh00g3w4i1.gif?width=640&crop=smart&format=png8&s=808b47232aad26edf0b996a9593e4caa834654f1)
 
  Random memes from [r/ProgrammerHumor](https://www.reddit.com/r/ProgrammerHumor/)
